@@ -17,3 +17,6 @@
 
 ## ドメインモデル図
 ![image](https://user-images.githubusercontent.com/48155865/143315545-c59a7457-4973-4939-a733-f7094a7430c1.png)
+
+## ER図
+https://app.diagrams.net/#G1o130tdPjlePTXYKKW_rZ0FZaheaEL8qw
